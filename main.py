@@ -17,4 +17,3 @@ written = entry_path.read_text(encoding="utf-8").rstrip("\n")
 assert written == LINE, "read-back does not match LINE"
 assert stat.S_IMODE(entry_path.stat().st_mode) == 0o644
 print(written)
-print(f"({len(LINE)} characters)")
