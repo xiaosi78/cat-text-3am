@@ -1,3 +1,5 @@
+"""3 A.M. cat text: the neighbour complained, so the human takes the blame."""
+
 import os
 import stat
 from pathlib import Path
